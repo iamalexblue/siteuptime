@@ -338,7 +338,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/chat.iamalex.blue.ico",
     "slug": "chat-gpt-web-next",
     "status": "down",
-    "uptime": "78.48%",
+    "uptime": "78.49%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -631,17 +631,17 @@
     "url": "https://status.iamalex.blue",
     "icon": "https://icons.duckduckgo.com/ip3/status.iamalex.blue.ico",
     "slug": "status",
-    "status": "up",
-    "uptime": "63.35%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "63.36%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "32.08%",
-    "time": 1299,
-    "timeDay": 366,
-    "timeWeek": 467,
-    "timeMonth": 512,
-    "timeYear": 1150,
+    "time": 1294,
+    "timeDay": 204,
+    "timeWeek": 414,
+    "timeMonth": 497,
+    "timeYear": 1147,
     "dailyMinutesDown": {
       "2026-08-11": 414,
       "2026-08-10": 1440,
@@ -896,7 +896,8 @@
       "2026-10-01": 1034,
       "2026-10-03": 186,
       "2026-10-02": 257,
-      "2026-10-08": 368
+      "2026-10-08": 368,
+      "2026-12-06": 1
     }
   }
 ]
